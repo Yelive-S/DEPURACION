@@ -351,16 +351,16 @@ Realiza las siguientes pruebas y marca cuáles pasan correctamente.
 
 | Prueba | Resultado esperado | ¿Pasó? |
 |---|---|---|
-| Enviar formulario vacío | Debe mostrar errores en varios campos. | Sí / No |
-| Escribir nombre de 2 letras | Debe mostrar error de nombre. | Sí / No |
-| Escribir edad menor a 12 | Debe mostrar error de edad. | Sí / No |
-| Escribir celular de 5 dígitos | Debe mostrar error de celular. | Sí / No |
-| No seleccionar taller | Debe mostrar error de taller. | Sí / No |
-| Enviar datos válidos | Debe registrar el participante. | Sí / No |
-| Usar el buscador | Debe filtrar por nombre o taller. | Sí / No |
-| Cargar datos de ejemplo | Deben aparecer registros en la tabla. | Sí / No |
-| Limpiar registros | La tabla debe quedar vacía. | Sí / No |
-| Cambiar tema | Debe cambiar el aspecto visual. | Sí / No |
+| Enviar formulario vacío | Debe mostrar errores en varios campos. | Sí |
+| Escribir nombre de 2 letras | Debe mostrar error de nombre. | Sí |
+| Escribir edad menor a 12 | Debe mostrar error de edad. | Sí |
+| Escribir celular de 5 dígitos | Debe mostrar error de celular. | Sí |
+| No seleccionar taller | Debe mostrar error de taller. | Sí |
+| Enviar datos válidos | Debe registrar el participante. | Sí |
+| Usar el buscador | Debe filtrar por nombre o taller. | Sí |
+| Cargar datos de ejemplo | Deben aparecer registros en la tabla. | Sí |
+| Limpiar registros | La tabla debe quedar vacía. | Sí |
+| Cambiar tema | Debe cambiar el aspecto visual. | Sí|
 
 ---
 

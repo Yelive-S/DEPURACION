@@ -101,8 +101,8 @@ function validateForm(data) {
     errors.fullName = "Escribe un nombre de al menos 4 caracteres.";
   }
 
-  if (!Number.isInteger(data.age) || data.age < 12 || data.age > 90) {
-    errors.age = "La edad debe estar entre 12 y 90 años.";
+  if (!Number.isInteger(data.age) || data.age < 14 || data.age > 90) {
+    errors.age = "La edad debe estar entre 14 y 90 años.";
   }
 
   if (!/^\d{10}$/.test(data.phone)) {
@@ -140,6 +140,7 @@ function clearAllErrors() {
 }
 
 function addParticipant(participant) {
+  console.log("Nuevo participante agregado:", participant.fullName);
   state.participants.unshift(participant);
   saveParticipants();
   render();

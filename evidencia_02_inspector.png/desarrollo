@@ -1,0 +1,14 @@
+###¿Qué datos llegaron a la función `validateForm`?
+En el panel de Local variables se ve que la función recibió un objeto data con los campos del formulario
+
+###¿Qué campo generó error?
+el campo que genero el error fue donde se coloca el numero de celular ya que debe de ingresarce un numero con 10 digitos
+
+###¿Qué condición del código detectó el error?
+if (!/^\d{10}$/.test(data.phone)) {
+    errors.phone = "El celular debe tener exactamente 10 dígitos.";
+}
+Esto significa que el valor de data.phone no cumplió con el patrón de 10 dígitos consecutivos
+
+###¿Qué pasó cuando corregiste los datos?
+cuando corregi el nuero de celular y escribi uno valido la condicion dejo de cumplirce 
